@@ -1,16 +1,14 @@
-## Hi there 👋
+### Ксения Карпович — начинающий IT-аналитик
 
-<!--
-**karpoviich/karpoviich** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Студентка 4 курса Брестского государственного технического университета, специальность «Искусственный интеллект». Интересуюсь бизнес- и системным анализом: работаю с SQL и Python, описываю требования к продукту (BPMN, user stories, use cases) и проектирую интерфейсы в Figma.
 
-Here are some ideas to get you started:
+**Проекты:**
+- [Анализ задержек доставки Olist](https://github.com/karpoviich/olist-delivery-analysis) — SQL-анализ реальных данных маркетплейса и требования к функции уведомлений: BPMN, user stories, use case, макеты
+- [HealthyJourneyBot](https://github.com/karpoviich/HealthyJourneyBot) — Telegram-бот на Python, который составляет меню на день с учётом цели, нормы калорий и аллергий
+- [Safety-es](https://github.com/karpoviich/Safety-es) — гибридная экспертная система контроля техники безопасности на строительной площадке на основе компьютерного зрения
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Портфолио UI/UX :** [Google Диск](https://drive.google.com/drive/folders/1oa8dtknVEMjK_eH0vJihPhrSA8HyiO3c?usp=sharing)
+
+**Инструменты:** SQL, Python, BPMN, draw.io, Figma, Git
+
+**Контакты:** ksenyakarpovich14@gmail.com · [Telegram](https://t.me/karpoviiich)
