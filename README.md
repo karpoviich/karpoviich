@@ -11,4 +11,4 @@
 
 **Инструменты:** SQL, Python, BPMN, draw.io, Figma, Git
 
-**Контакты:** ksenyakarpovich14@gmail.com · [Telegram](https://t.me/karpoviiich)
+**Контакты:** ksenyakarpovich14@gmail.com · [Telegram](https://t.me/karpoviiiich)
